@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d2dae6;
+}
+
+.content{
+    background-color: white;
+    width: 300px;
+    height: 400px;
+    margin: 100px auto;
+    padding: 20px 40px;
+    border-radius: 20px;
+    padding-top: 20px;
+}
+
+p {
+    text-align: center;
+    padding: 20px;
+    font-size: larger;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+}
+
+input[type="submit"]{
+    background: linear-gradient(135deg, #3498db, #6dd5fa);
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+input[type="submit"]:hover{
+    background: linear-gradient(135deg, #5dade2, #85c1e9);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input[type="text"]:hover {
+    border-color: #6dd5fa;
+}
+
+input[type="text"]:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.35);
+}
+
+input[type="password"] {
+    width: 100%;
+    padding: 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input[type="password"]:hover {
+    border-color: #6dd5fa;
+}
+
+input[type="password"]:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.35);
+}
